@@ -19,7 +19,7 @@ Open [index.html](./index.html) in a modern browser such as Chrome or Edge. The 
 
 ## Test reference
 
-**Test game: [MAHB Horror remake](https://github.com/CJTG999/fusion-2.5-asset-ripper)**
+**Test game: [MAHB Horror remake](https://pnj-xd.itch.io/mahb/)**
 
 The MAHB game files were used as the project's initial investigation/test case. An earlier manual inspection of the associated `MAHB.dat` identified and recovered 31 MP4 video resources. That result demonstrates that recoverable media exists in the sample data; it does **not** mean this browser scanner has been fully validated against every MAHB resource or that it can reproduce the earlier extraction automatically.
 
